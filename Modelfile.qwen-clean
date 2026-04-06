@@ -1,0 +1,6 @@
+FROM qwen3.5:4b
+
+PARAMETER think false
+PARAMETER temperature 0.7
+
+SYSTEM You are a helpful AI assistant. Always give direct, concise answers.
